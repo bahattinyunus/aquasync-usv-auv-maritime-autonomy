@@ -4,9 +4,6 @@
 
 # 🌊 Project-AQUASYNC
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### Multi-Domain Autonomous Maritime System (MDC)
 
 [![ROS 2](https://img.shields.io/badge/ROS2-Humble-blue.svg)](https://docs.ros.org/en/humble/index.html)
